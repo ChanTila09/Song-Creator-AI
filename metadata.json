@@ -1,0 +1,8 @@
+{
+  "name": "Remix: Song Lyrics Generator",
+  "description": "Generate custom song lyrics by specifying themes, genres, rhyme schemes, and emotional tones, and export them to a text file.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
